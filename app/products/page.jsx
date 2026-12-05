@@ -18,7 +18,7 @@ export default async function Products() {
               href={`/products/${product.id}`}
               className="bg-slate-200 p-3 rounded-2"
             >
-              Go to
+              Go
             </Link>
           </div>
         ))}
